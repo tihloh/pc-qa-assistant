@@ -3,12 +3,12 @@ scope: project
 repository: tihloh/pc-qa-assistant
 active_branch: main
 visibility: public
-memory_directory: .ai-memory/
-general_memory_repository: tihloh/ai-memory
+memory_directory: .ai-policy/
+general_memory_repository: tihloh/ai-policy
 memory_sync:
   enabled: true
   scope: development_project_threads_only
-  general_repo: tihloh/ai-memory
+  general_repo: tihloh/ai-policy
   mode: best_effort_checkpoints
   automatic_background_sync: false
   general_writes_only_for_cross_project_knowledge: true

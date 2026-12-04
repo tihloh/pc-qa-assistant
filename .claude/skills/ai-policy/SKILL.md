@@ -1,17 +1,17 @@
 ---
-name: ai-memory
+name: ai-policy
 description: Recall, reconcile and checkpoint GitHub-backed development memory for authorized projects. Use for prior decisions, project context and explicit memory sync; not ordinary chats.
-compatibility: Requires authorized access to private tihloh/ai-memory via GitHub or trusted checkout; writes require scoped authorization and a capable Git client.
+compatibility: Requires authorized access to private tihloh/ai-policy via GitHub or trusted checkout; writes require scoped authorization and a capable Git client.
 metadata:
   version: "1.1.0"
 ---
 
-# AI Memory
+# AI Policy
 
 ## Initialize
-- For relevant development tasks only, use the existing private GitHub/Markdown store `tihloh/ai-memory`. Honor opt-out. Do not assume access, identity or authorization.
+- For relevant development tasks only, use the existing private GitHub/Markdown store `tihloh/ai-policy`. Honor opt-out. Do not assume access, identity or authorization.
 - Read accepted `BOOTSTRAP.md` and `config.yaml`; reuse verified session context until scope or revision changes. Identify actual provider/account. If bootstrap is absent or inconsistent, fall back to `INSTRUCTIONS.md`, `RULES.md`, `GOALS.md` and applicable `SYNC.md`. If unavailable, report the gap; never invent memory.
-- For project memory require accepted active-branch `.ai-memory/config.yaml` with `memory_sync.enabled: true`; obey local instructions and rules. Unknown identity blocks writes.
+- For project memory require accepted active-branch `.ai-policy/config.yaml` with `memory_sync.enabled: true`; obey local instructions and rules. Unknown identity blocks writes.
 
 ## Recall
 - Read relevant general shared/own MEMORY.md and enabled project shared/own indexes; other agents read-only when authorized and useful. Start with indexes, then one or two relevant topics and at most two chunks per scope; expand when necessary.
